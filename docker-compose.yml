@@ -3,5 +3,5 @@ services:
     container_name: UOBot
     build: ./bot
     environment:
-      - TOKEN=$TOKEN
+      - TOKEN=${TOKEN:?Set TOKEN in the environment or a local .env file}
     restart: always
